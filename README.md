@@ -1,34 +1,51 @@
 # Fernando Sozo Marcolin
 
-Estudante de Engenharia de Computação na FURG, com foco em desenvolvimento backend, engenharia de software e sistemas autônomos. Atualmente estudo inteligência artificial, com ênfase em visão computacional e processamento de linguagem natural.
+I'm a Computer Engineering undergraduate at the Federal University of Rio Grande (FURG), with interests in **backend development, embedded systems, and computer vision**.
 
-## Projetos em destaque
+My experience includes developing web applications with Python, Django, and FastAPI, as well as working with C++, ROS 2, and simulation environments for robotic systems. I also explore practical applications of computer vision and natural language processing through personal projects.
 
-### [SmartLearning](https://github.com/Fernandoszmaclin/SmartLearning)
-
-Ambiente acadêmico completo com editor em blocos, Pomodoro, gestão de matérias, calendário e planejamento semanal. Desenvolvido com **Django, JavaScript, CSS e PostgreSQL/SQLite**.
+## Featured Projects
 
 ### [DocLens](https://github.com/Fernandoszmaclin/DocLens)
 
-Aplicação web para buscar informações em memorandos e comunicados em português, combinando OCR e busca híbrida com NLP e TF-IDF. Os resultados mostram o trecho encontrado destacado na página de origem. Desenvolvido com **Python, OpenCV, EasyOCR, SQLite e JavaScript**.
+A document retrieval application that combines **OCR, natural language processing, and hybrid search** to find information in PDFs and scanned images.
+
+Built with **Python, FastAPI, OpenCV, EasyOCR, and SQLite**, featuring semantic search, TF-IDF, visual highlighting of retrieved passages, automated tests, and reproducible evaluations.
+
+### [SmartLearning](https://github.com/Fernandoszmaclin/SmartLearning)
+
+An academic productivity platform that brings together note-taking, task management, scheduling, and study tools.
+
+Developed with **Django, Python, JavaScript, and SQLite/PostgreSQL**, featuring a block-based editor, calendar, weekly planner, Pomodoro timer, user authentication, and automated tests.
 
 ### [ProcessManager](https://github.com/Fernandoszmaclin/ProcessManager)
 
-Simulador de sistemas operacionais que reúne escalonamento de processos, memória paginada, algoritmos de substituição de páginas e dispositivos de entrada e saída, desenvolvido em **Python**.
+An operating systems simulator developed in **Python**, implementing CPU scheduling, paged memory management, page replacement algorithms, and I/O device simulation.
+
+The project explores operating system concepts through practical implementations and algorithm comparisons.
 
 ### [FileSystem](https://github.com/Fernandoszmaclin/FileSystem)
 
-Simulador de sistema de arquivos baseado em i-nodes, com disco persistido em uma imagem de 128 MiB e um terminal com comandos como `ls`, `cp`, `mv`, `mkdir` e `chmod`. Desenvolvido em **C11**.
+A persistent file system simulator written in **C11**, implementing an inode-based architecture with a 128 MiB virtual disk.
 
-## Conhecimentos
+Includes file and directory operations, permission management, and a command-line interface with commands such as `ls`, `cp`, `mv`, `mkdir`, and `chmod`.
 
-- **Linguagens:** Python, C, C++, JavaScript e SQL
-- **Web e dados:** Django, PostgreSQL, HTML e CSS
-- **Robótica:** ROS 2 e Gazebo
-- **Ferramentas:** Git, Docker e Linux
+## Research Experience
 
-Também mantenho um repositório com [resoluções de LeetCode](https://github.com/Fernandoszmaclin/LeetCode).
+### Hydrone — Amphibious Drone Research
 
-## Contato
+Contributed to the research and development of an amphibious drone at FURG, working on the integration of navigation and computer vision systems in simulation environments.
 
-[LinkedIn](https://www.linkedin.com/in/fernando-sozo-marcolin-18b336321/) · [E-mail](mailto:fermarcolin1@gmail.com)
+Developed and integrated ROS 2 nodes using **Python and C++**, working with **ROS 2, MAVROS, ArduPilot, and Gazebo** in a collaborative research environment.
+
+## Technical Skills
+
+- **Languages:** Python, C, C++, JavaScript, SQL
+- **Backend & Databases:** Django, FastAPI, PostgreSQL, SQLite
+- **Computer Vision:** OpenCV, EasyOCR
+- **Robotics & Embedded Systems:** ROS 2, MAVROS, ArduPilot, Gazebo
+- **Tools:** Git, GitHub Actions, Docker, Linux
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/fernandoszmaclin/) · [GitHub](https://github.com/Fernandoszmaclin)
