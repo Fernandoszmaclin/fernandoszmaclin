@@ -32,7 +32,7 @@ Includes file and directory operations, permission management, and a command-lin
 
 ## Research Experience
 
-### Hydrone — Amphibious Drone Research
+### Hydrone - Amphibious Drone Research
 
 Contributed to the research and development of an amphibious drone at FURG, working on the integration of navigation and computer vision systems in simulation environments.
 
